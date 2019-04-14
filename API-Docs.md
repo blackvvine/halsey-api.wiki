@@ -1,6 +1,8 @@
 QOS
 ====
 
+/qos
+
 no input
 
 ```
@@ -20,7 +22,7 @@ no input
 IDS Events
 ==========
 
-/ids/events
+/ids/events?ids_min_id=20&ips_min_id=12
 
 no input
 
